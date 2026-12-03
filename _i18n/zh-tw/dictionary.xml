@@ -3124,13 +3124,10 @@
   <block id="e5d08baeafbbe2f9e8bdd3ff230e6324" category="image-alt">滑入電源供應器</block>
   <block id="d90ea8bad7ee11e7e7e7882bac927a7d" category="list-text">將把手向下推入 PSU 的主體。</block>
   <block id="bcdacc9c697aa590d49c2ccd50117ec0" category="summary">SGF6112 儲存設備內含 12 個 SSD 磁碟機。磁碟機上的資料受到 RAID 配置的保護、可讓應用裝置從任何單一磁碟機故障中恢復、而無需從另一個節點複製資料。 </block>
-  <block id="c1832b9873fb3999a76485f6d3a49386" category="paragraph">SGF6112 儲存設備內含 12 個 SSD 磁碟機。磁碟機上的資料受到 RAID 配置的保護、可讓應用裝置從任何單一磁碟機故障中恢復、而無需從另一個節點複製資料。</block>
-  <block id="dfde96a3e4b0a76db6bccbc851c15767" category="paragraph">在初始磁碟機故障修正之前、第二個磁碟機故障可能需要從其他節點複製資料、才能還原備援。如果單一複本 ILM 規則在使用中或過去曾使用過、或是資料備援受其他節點故障影響、則備援還原可能需要較長時間、而且可能不可能。因此、如果其中一個 SGF6112 磁碟機故障、您必須儘快更換、以確保備援。</block>
   <block id="95852c03bb82f44a0187a86edb20286d" category="inline-link-macro">檢視故障磁碟機所造成的警示</block>
   <block id="5e4370db5b95d48d61cd9b57a7d77dcf" category="list-text">您已確認哪個磁碟機發生故障、方法是注意磁碟機的左 LED 燈為穩定琥珀色、或使用 Grid Manager 來 <block ref="b649a3c42eab8e9b9acbcac003c8de8f" category="inline-link-macro-rx"></block>。</block>
   <block id="858c9d82872f5f916706145193da9b68" category="admonition">請參閱檢視狀態指標以驗證故障的相關資訊。</block>
   <block id="6d1de5929b6d457ecc26e0c26c95146a" category="list-text">驗證磁碟機的左側故障 LED 是否為琥珀色、或使用警示中的磁碟機插槽 ID 來找出磁碟機。</block>
-  <block id="52f5e0bc3859bc5f5e25130b6c7e8881" category="cell">定位</block>
   <block id="6ae50e1c81741ace11991b103b556c0e" category="paragraph">更換的磁碟機會自動重建、並使用工作磁碟機的鏡射資料。磁碟機 LED 最初應該會閃爍、但系統一旦判斷磁碟機有足夠容量且正常運作、就會停止閃爍。</block>
   <block id="cfd238f31c00876df93805add562cd91" category="paragraph">您可以使用Grid Manager來檢查重新建置的狀態。</block>
   <block id="09ac38e9a484d4831d14a05ed89222c0" category="list-text">您擁有正確的更換風扇。</block>
@@ -6442,10 +6439,6 @@
   <block id="485a9519c242ba7156f63392f9cb522b" category="doc">更換儲存控制器機架中的電源供應器（SG6260）</block>
   <block id="ca678b87bc51d24ebc1a17d0cecfc5c7" category="summary">SGF6212 儲存設備包含 12 個 SSD 磁碟機。磁碟機上的資料受到 RAID 配置的保護，使設備能夠從任何單一磁碟機故障中恢復，而無需從其他節點複製資料。</block>
   <block id="3fd9ec77dafd6c3c3c35db186ef571ad" category="doc">更換 SGF6212 中的磁碟機</block>
-  <block id="b396d1482631569b687796a84a10474b" category="paragraph">SGF6212 儲存設備包含 12 個 SSD 磁碟機。當 SGF6212 作為儲存節點運作時，磁碟機上的資料受 RAID 方案保護，即使單一磁碟機發生故障，應用裝置也能恢復，無需從其他節點複製資料。當 SGF6212 作為閘道節點運作時，單一磁碟機故障會導致快取容量減少。</block>
-  <block id="c53c1eb6323f9412b9dcc001ec21911b" category="paragraph">如果 SGF6212 作為儲存節點運作，在初始磁碟機故障修正之前第二個磁碟機發生故障，可能需要從其他節點複製資料以還原備援。如果目前或過去使用過單一複本 ILM 規則，或資料備援受到其他節點故障的影響，則還原備援可能需要更長時間，甚至可能無法還原。因此，如果 SGF6212 的其中一個磁碟機發生故障，您必須盡快更換，以確保備援。</block>
-  <block id="82e7ef2fd4f2b6036a591f92c4ee7cd5" category="paragraph">如果 SGF6212 作為閘道節點運作，則 SGF6212 中的每個磁碟機故障都會導致快取容量進一步減少。此外，故障磁碟機上的任何快取資料將不再被快取。其他磁碟機故障可能會導致作業系統故障，因此您必須盡快更換故障磁碟機以確保可用性。</block>
-  <block id="b3e2748ac154dc7d7a05575a2d6142ac" category="admonition">如果三個或更多磁碟機發生故障，節點可能無法執行 StorageGRID。它將退出網格，重新開機，並啟動 StorageGRID Appliance Installer 以便診斷和修復儲存問題。</block>
   <block id="aecd6bd645cbbea5e7756d38c00ea3ab" category="list-text">如果 SGF6212 用作儲存節點，且多個磁碟機發生故障並已更換，您可能會收到警示，提示某些磁碟區需要還原資料。如果收到警示，請在嘗試磁碟區還原之前，選擇 *Nodes* &gt;<block ref="21f42a4f88dddd2b0d2ffb02368a6a92" prefix=" " category="inline-code"></block> &gt; *Hardware*。在頁面的 StorageGRID Appliance 區段中,確認 Storage RAID mode 狀態為正常或正在重建。如果狀態顯示一個或多個磁碟機發生故障，請在嘗試磁碟區還原之前解決此問題。</block>
   <block id="0e2fc9a2e913da6dbef26b517723d235" category="summary">SGF6212 設備和 SG6200-CN 控制器配有七個散熱風扇。如果其中一個風扇發生故障、您必須盡快更換、以確保設備正常散熱。</block>
   <block id="71a16b600f24b043c081ccf11439f8cd" category="doc">更換 SGF6212 或 SG6200-CN（SG6260）中的風扇</block>
@@ -6599,4 +6592,11 @@
   <block id="5e4e9f34966ee54cc6cc4af50cd4835c" category="paragraph">如果 E4000 控制器運作不佳或發生故障，您可能需要更換它。</block>
   <block id="d23e59635824c5cc5d1b8b63a31f939f" category="paragraph">準備移除故障控制器並將其離線。您可以使用 SANtricity System Manager 來執行這些步驟。</block>
   <block id="46d7056058f07da95a8d94d297493eb9" category="paragraph">從 StorageGRID 12.0 版本開始，StorageGRID 設備安裝程式的版本號碼與 StorageGRID 軟體的版本號碼一致。使用者不再需要自行判斷哪些版本可以相容。請參閱 <block ref="d2475d6316f915c8f13cbc6042a2740a" category="inline-link-macro-rx"></block>。</block>
+  <block id="aca744a367076d9b31f81ea97068fc3f" category="paragraph">SGF6112 儲存應用裝置包含 12 個 SSD 磁碟機。當 SGF6112 作為儲存節點運作時，磁碟機上的資料會受到 RAID 機制保護，使應用裝置能夠從任何單一磁碟機故障中恢復，而無需從其他節點取得資料複本。當 SGF6112 作為閘道節點運作時，單一磁碟機故障會導致快取容量減少。</block>
+  <block id="b2a68aee5b97494b0388f0a7caba5a6f" category="paragraph">如果 SGF6112 運作為儲存節點，在初始磁碟機故障修復之前第二個磁碟機發生故障，則可能需要從其他節點複製資料以還原備援。如果目前或過去曾使用單一複本 ILM 規則，或者資料備援受到其他節點故障的影響，則此備援的還原可能需要更長的時間，甚至可能無法進行。因此，如果 SGF6112 的其中一個磁碟機發生故障，您必須盡快將其更換以確保備援。</block>
+  <block id="25b6e15fae32b0afb4262d2f685237f0" category="paragraph">如果 SGF6112 運作做為閘道節點，SGF6112 中的每次磁碟機故障都會導致快取容量進一步減少。此外，故障磁碟機上的任何快取資料將不再被快取。額外的磁碟機故障可能會導致作業系統故障，因此您必須盡快更換故障的磁碟機以確保可用度。</block>
+  <block id="d2a294cf0bf13676d675fa9017a80888" category="paragraph">SGF6212 儲存應用裝置包含 12 個 SSD 磁碟機。當 SGF6212 作為儲存節點運作時，磁碟機上的資料會受到 RAID 機制的保護，使應用裝置能夠從任何單一磁碟機故障中恢復，而無需從其他節點取得資料複本。當 SGF6212 作為閘道節點運作時，單一磁碟機故障會導致快取容量減少。</block>
+  <block id="6b1e2a4b5410878c5559dbdf01cdb2d3" category="paragraph">如果 SGF6212 做為儲存節點運作，在第一個磁碟機故障修復之前第二個磁碟機也故障，則可能需要從其他節點複製資料以還原備援。如果目前或過去使用過單一複本 ILM 規則，或資料備援受到其他節點故障的影響，則還原備援可能需要更長時間，甚至可能無法還原。因此，如果 SGF6212 的某個磁碟機發生故障，則必須盡快更換，以確保備援。</block>
+  <block id="314d628424e8ca3aaabe9681c6fd352f" category="paragraph">如果 SGF6212 運作為閘道節點，SGF6212 中的每次磁碟機故障都會導致快取容量進一步減少。此外，故障磁碟機上的任何快取資料將不再被快取。額外的磁碟機故障可能會導致作業系統故障，因此您必須盡快更換故障的磁碟機以確保可用度。</block>
+  <block id="0776109bdd233074dc9d43104bb9404d" category="admonition">如果三個或更多磁碟機故障，節點可能無法執行 StorageGRID。節點將退出網格，重新開機，並產品發表 StorageGRID 應用裝置安裝程式，以便診斷和修理儲存設備問題。</block>
 </blocks>
