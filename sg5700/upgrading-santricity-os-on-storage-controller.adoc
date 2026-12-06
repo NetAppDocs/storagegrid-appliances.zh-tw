@@ -15,7 +15,7 @@ summary: 為了確保儲存控制器發揮最佳功能、您必須升級SANtrici
 
 請參閱 https://imt.netapp.com/matrix/#welcome["NetApp互通性對照表工具IMT （不含）"^] 判斷您應該使用的版本。
 
-從下載新的 SANtricity OS 軟體檔案 https://mysupport.netapp.com/site/products/all/details/storagegrid-appliance/downloads-tab["NetApp下載：StorageGRID NetApp產品"^]。
+從  https://mysupport.netapp.com/site/products/all/details/storagegrid-appliance/downloads-tab["NetApp下載：StorageGRID NetApp產品"^] 下載新的 SANtricity 作業系統軟體檔案。升級前，請檢閱下載頁面上的升級資訊。某些 SANtricity 作業系統版本需要進行中間升級或最低的 StorageGRID Hotfix。
 
 根據SANtricity 目前安裝的版本、使用下列其中一個程序：
 

@@ -6599,4 +6599,5 @@
   <block id="6b1e2a4b5410878c5559dbdf01cdb2d3" category="paragraph">如果 SGF6212 做為儲存節點運作，在第一個磁碟機故障修復之前第二個磁碟機也故障，則可能需要從其他節點複製資料以還原備援。如果目前或過去使用過單一複本 ILM 規則，或資料備援受到其他節點故障的影響，則還原備援可能需要更長時間，甚至可能無法還原。因此，如果 SGF6212 的某個磁碟機發生故障，則必須盡快更換，以確保備援。</block>
   <block id="314d628424e8ca3aaabe9681c6fd352f" category="paragraph">如果 SGF6212 運作為閘道節點，SGF6212 中的每次磁碟機故障都會導致快取容量進一步減少。此外，故障磁碟機上的任何快取資料將不再被快取。額外的磁碟機故障可能會導致作業系統故障，因此您必須盡快更換故障的磁碟機以確保可用度。</block>
   <block id="0776109bdd233074dc9d43104bb9404d" category="admonition">如果三個或更多磁碟機故障，節點可能無法執行 StorageGRID。節點將退出網格，重新開機，並產品發表 StorageGRID 應用裝置安裝程式，以便診斷和修理儲存設備問題。</block>
+  <block id="4fc3fc7226e870e749dba53da9f08987" category="paragraph">從 <block ref="17b838622e0459e6c950b0d070de6b4f" category="inline-link-rx"></block> 下載新的 SANtricity 作業系統軟體檔案。升級前，請檢閱下載頁面上的升級資訊。某些 SANtricity 作業系統版本需要進行中間升級或最低的 StorageGRID Hotfix。</block>
 </blocks>
