@@ -55,40 +55,5 @@ image::../media/sgf6112_two-slot-riser_guide-pin.png[主機板上的雙插槽擴
 ** https://docs.netapp.com/us-en/storagegrid/admin/kms-overview-of-kms-and-appliance-configuration.html#set-up-the-appliance["設定應用裝置的節點加密"^]
 
 
-. 登入應用裝置：
-+
-.. 輸入下列命令： `ssh admin@_grid_node_IP_`
-.. 輸入中所列的密碼 `Passwords.txt` 檔案：
-.. 輸入下列命令以切換至root： `su -`
-.. 輸入中所列的密碼 `Passwords.txt` 檔案：
-
-
-. 還原應用裝置的 BMC 網路連線能力。有兩種選擇：
-+
-** 使用靜態 IP 、網路遮罩和閘道
-** 使用 DHCP 取得 IP 、網路遮罩和閘道
-+
-... 若要還原 BMC 組態以使用靜態 IP 、網路遮罩和閘道、請輸入下列命令：
-+
-`*run-host-command ipmitool lan set 1 ipsrc static*`
-
-+
-`*run-host-command ipmitool lan set 1 ipaddr _Appliance_IP_*`
-
-+
-`*run-host-command ipmitool lan set 1 netmask _Netmask_IP_*`
-
-+
-`*run-host-command ipmitool lan set 1 defgw ipaddr _Default_gateway_*`
-
-... 若要還原 BMC 組態以使用 DHCP 取得 IP 、網路遮罩和閘道、請輸入下列命令：
-+
-`*run-host-command ipmitool lan set 1 ipsrc dhcp*`
-
-
-
-
-
-. 還原 BMC 網路連線之後、請連線至 BMC 介面以稽核及還原您可能已套用的任何其他自訂 BMC 組態。例如、您應該確認 SNMP 設陷目的地和電子郵件通知的設定。請參閱 link:../installconfig/configuring-bmc-interface.html["設定 BMC 介面"]。
 . 確認應用裝置節點出現在Grid Manager中、且未顯示任何警示。
 
